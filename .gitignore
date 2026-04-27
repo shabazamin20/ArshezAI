@@ -1,0 +1,63 @@
+# ── Maven ─────────────────────────────────────────────────────────────────────
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ── Environment / Secrets — NEVER commit these ────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+credentials.txt
+
+# ── IntelliJ IDEA ─────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+
+# ── Eclipse ───────────────────────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+bin/
+
+# ── Node / npm (frontend) ─────────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/.npm/
+frontend/node/
+npm-debug.log*
+yarn-debug.log*
+
+# ── Frontend build output ─────────────────────────────────────────────────────
+# Rebuilt automatically by Maven or Railway during deploy — not needed in git
+src/main/resources/static/assets/
+src/main/resources/static/index.html
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Spring Boot DevTools ──────────────────────────────────────────────────────
+.reloadtrigger
